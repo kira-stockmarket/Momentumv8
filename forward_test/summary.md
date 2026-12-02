@@ -1,20 +1,20 @@
-# Forward test - 2026-12-01
+# Forward test - 2026-12-02
 
-**NAV:** INR 98,751  |  **Since inception (2026-09-25):** -1.25%  |  **Drawdown:** 1.86%  |  **Cash:** 18.5%
+**NAV:** INR 98,174  |  **Since inception (2026-09-25):** -1.83%  |  **Drawdown:** 2.43%  |  **Cash:** 18.6%
 
-**Ann. vol:** 7.7%  |  **Days live:** 44
+**Ann. vol:** 7.7%  |  **Days live:** 45
 
 > Not a rebalance day - holding.
 
 ### Holdings
 | Symbol | Weight |
 |---|---|
-| GAIL | 15.18% |
-| DRREDDY | 15.01% |
-| SONACOMS | 13.65% |
-| ANANDRATHI | 10.74% |
-| AUROPHARMA | 8.80% |
-| HFCL | 6.90% |
-| MARICO | 6.63% |
-| RADICO | 3.31% |
-| ADANIPORTS | 1.25% |
+| GAIL | 15.15% |
+| DRREDDY | 14.97% |
+| SONACOMS | 13.68% |
+| ANANDRATHI | 10.71% |
+| AUROPHARMA | 8.74% |
+| HFCL | 6.97% |
+| MARICO | 6.54% |
+| RADICO | 3.33% |
+| ADANIPORTS | 1.28% |
