@@ -1,20 +1,20 @@
-# Forward test - 2026-12-15
+# Forward test - 2026-12-16
 
-**NAV:** INR 100,054  |  **Since inception (2026-09-25):** +0.05%  |  **Drawdown:** 1.03%  |  **Cash:** 21.5%
+**NAV:** INR 99,872  |  **Since inception (2026-09-25):** -0.13%  |  **Drawdown:** 1.21%  |  **Cash:** 21.6%
 
-**Ann. vol:** 8.7%  |  **Days live:** 54
+**Ann. vol:** 8.6%  |  **Days live:** 55
 
 > Not a rebalance day - holding.
 
 ### Holdings
 | Symbol | Weight |
 |---|---|
-| DIVISLAB | 15.23% |
-| MARICO | 15.19% |
-| COALINDIA | 12.06% |
-| NATCOPHARM | 10.70% |
+| MARICO | 15.40% |
+| DIVISLAB | 15.02% |
+| COALINDIA | 12.11% |
+| NATCOPHARM | 10.80% |
 | ONGC | 9.68% |
-| CASTROLIND | 7.11% |
-| PIIND | 5.48% |
-| AJANTPHARM | 2.87% |
+| CASTROLIND | 7.10% |
+| PIIND | 5.32% |
+| AJANTPHARM | 2.84% |
 | VEDL | 0.18% |
