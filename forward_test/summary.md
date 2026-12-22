@@ -1,8 +1,8 @@
-# Forward test - 2026-12-21
+# Forward test - 2026-12-22
 
-**NAV:** INR 99,888  |  **Since inception (2026-09-25):** -0.11%  |  **Drawdown:** 1.20%  |  **Cash:** 21.6%
+**NAV:** INR 99,894  |  **Since inception (2026-09-25):** -0.11%  |  **Drawdown:** 1.19%  |  **Cash:** 21.6%
 
-**Ann. vol:** 8.4%  |  **Days live:** 58
+**Ann. vol:** 8.3%  |  **Days live:** 59
 
 > Not a rebalance day - holding.
 
