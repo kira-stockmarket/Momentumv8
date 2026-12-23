@@ -2,20 +2,20 @@
   "version": 1,
   "inception_date": "2026-09-25",
   "initial_capital": 100000.0,
-  "cash": 21548.380372657895,
+  "cash": 21553.938486642906,
   "positions": {
     "MARICO": 15383.366076443073,
-    "VEDL": 177.7378896798719,
+    "VEDL": 177.73788967987187,
     "ONGC": 9669.528789430708,
     "NATCOPHARM": 10785.982781893716,
     "CASTROLIND": 7093.690684776559,
     "AJANTPHARM": 2832.3960771088364,
     "DIVISLAB": 15000.738430206235,
     "PIIND": 5312.046375864435,
-    "COALINDIA": 12090.011244625277
+    "COALINDIA": 12090.011244625279
   },
   "peak_value": 101098.39265514533,
-  "last_processed_date": "2026-12-22",
+  "last_processed_date": "2026-12-23",
   "last_decision_date": "2026-12-10",
   "last_slot_weights": [
     0.07162059098482132,
