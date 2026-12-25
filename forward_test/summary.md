@@ -4,7 +4,7 @@
 
 **Ann. vol:** 8.2%  |  **Days live:** 61
 
-> Rebalance staged for next open (9 names, cash 24.6%); universe scored: 499, skipped: {'no_bar': 1, 'short_history': 0, 'nan_features': 0}
+> Decision for 2026-12-24 already made (idempotent re-run).
 
 ### Holdings
 | Symbol | Weight |
