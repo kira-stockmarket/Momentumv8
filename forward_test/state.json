@@ -2,20 +2,20 @@
   "version": 1,
   "inception_date": "2026-09-25",
   "initial_capital": 100000.0,
-  "cash": 24344.519627452006,
+  "cash": 24350.798967832103,
   "positions": {
-    "MARICO": 10688.198087535322,
+    "MARICO": 10688.19808753532,
     "ONGC": 2079.635776234424,
     "CASTROLIND": 6498.56658069158,
-    "HFCL": 14995.66886705344,
+    "HFCL": 14995.668867053442,
     "MANKIND": 12357.915116604092,
     "NTPCGREEN": 223.27494360665457,
     "PAGEIND": 14909.254287837126,
     "3MINDIA": 5562.088046941232,
-    "THERMAX": 7632.0417664349225
+    "THERMAX": 7632.041766434923
   },
   "peak_value": 101098.39265514533,
-  "last_processed_date": "2026-12-30",
+  "last_processed_date": "2026-12-31",
   "last_decision_date": "2026-12-24",
   "last_slot_weights": [
     0.06510893255472183,

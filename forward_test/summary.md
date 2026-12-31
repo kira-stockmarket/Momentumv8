@@ -1,8 +1,8 @@
-# Forward test - 2026-12-30
+# Forward test - 2026-12-31
 
-**NAV:** INR 99,291  |  **Since inception (2026-09-25):** -0.71%  |  **Drawdown:** 1.79%  |  **Cash:** 24.5%
+**NAV:** INR 99,297  |  **Since inception (2026-09-25):** -0.70%  |  **Drawdown:** 1.78%  |  **Cash:** 24.5%
 
-**Ann. vol:** 8.1%  |  **Days live:** 64
+**Ann. vol:** 8.0%  |  **Days live:** 65
 
 > Not a rebalance day - holding.
 
@@ -10,7 +10,7 @@
 | Symbol | Weight |
 |---|---|
 | HFCL | 15.10% |
-| PAGEIND | 15.02% |
+| PAGEIND | 15.01% |
 | MANKIND | 12.45% |
 | MARICO | 10.76% |
 | THERMAX | 7.69% |
